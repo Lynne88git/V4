@@ -1,0 +1,40 @@
+{
+	"name": "directus-extension-frontify-image-selector",
+	"description": "Please enter a description for your extension",
+	"icon": "extension",
+	"version": "1.0.0",
+	"keywords": [
+		"directus",
+		"directus-extension",
+		"directus-extension-interface"
+	],
+	"type": "module",
+	"files": [
+		"src"
+	],
+	"directus:extension": {
+		"type": "interface",
+		"path": "src/index.ts",
+		"source": "src/index.ts",
+		"host": "^10.10.0"
+	},
+	"scripts": {
+		"build": "directus-extension build",
+		"dev": "directus-extension build -w --no-minify",
+		"link": "directus-extension link",
+		"validate": "directus-extension validate"
+	},
+	"devDependencies": {
+		"@directus/extensions-sdk": "^10.1.0",
+		"@types/express": "^5.0.1",
+		"@types/node": "^22.13.16",
+		"typescript": "^5.8.2",
+		"vue": "^3.5.13"
+	},
+	"dependencies": {
+		"@frontify/frontify-authenticator": "^2.0.0",
+		"@frontify/frontify-finder": "^2.2.0",
+		"axios": "^1.8.4",
+		"express": "^5.1.0"
+	}
+}
